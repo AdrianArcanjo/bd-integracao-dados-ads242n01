@@ -10,8 +10,7 @@
 
 | Nome | Matrícula | Usuário do GitHub |
 | --- | --- | --- |
-|  |  |  |
-|  |  |  |
+| Adrian Arcanjo Araujo | 2377866 | AdrianArcanjo |
 
 ## O cenário
 
